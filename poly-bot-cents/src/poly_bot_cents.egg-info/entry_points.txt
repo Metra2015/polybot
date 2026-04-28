@@ -1,0 +1,3 @@
+[console_scripts]
+polybot = polybot.main:main
+polybot-dashboard = polybot.dashboard:main
